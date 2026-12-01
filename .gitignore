@@ -32,3 +32,7 @@ backend/scrape_jobs/
 # Frontend
 frontend/node_modules/
 frontend/.next/
+
+frontend/AGENTS.md
+
+frontend/CLAUDE.md
